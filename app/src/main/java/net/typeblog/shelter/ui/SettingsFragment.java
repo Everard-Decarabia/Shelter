@@ -123,10 +123,10 @@ public class SettingsFragment extends PreferenceFragmentCompat implements Prefer
         // Disable FileShuttle for Android Go
         // as it requires SYSTEM_ALERT_WINDOW which
         // is not allowed on Go devices
-        ActivityManager am = (ActivityManager) getContext().getSystemService(Context.ACTIVITY_SERVICE);
-        if (am.isLowRamDevice()) {
-            mPrefCrossProfileFileChooser.setEnabled(false);
-        }
+        //ActivityManager am = (ActivityManager) getContext().getSystemService(Context.ACTIVITY_SERVICE);
+       // if (am.isLowRamDevice()) {
+       //     mPrefCrossProfileFileChooser.setEnabled(false);
+       // }
     }
 
     @Override
